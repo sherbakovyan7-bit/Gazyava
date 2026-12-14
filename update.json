@@ -1,6 +1,6 @@
 {
-  "version": "3.326",
-  "title": "Каталог серверов и безопасные моды",
-  "package_url": "https://github.com/sherbakovyan7-bit/Gazyava/releases/download/v3.326/Gazyava-v3.326-launcher-package.zip",
-  "sha256": "34ca158891cf2f2730c8abaffbda02eee07eace572c453991dcc18c029ef9488"
+  "version": "3.327",
+  "title": "Удаление миров и очистка кэша",
+  "package_url": "https://github.com/sherbakovyan7-bit/Gazyava/releases/download/v3.327/Gazyava-v3.327-launcher-package.zip",
+  "sha256": "0a3515f69da01801110dc7f13e88900f7f11194ac9a9b9342466ad304cf08297"
 }
