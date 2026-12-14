@@ -4,7 +4,7 @@
 
 ## Установка
 
-1. Скачайте `Gazyava-v3.327-launcher-package.zip` из Releases.
+1. Скачайте `Gazyava-v3.328-launcher-package.zip` из Releases.
 2. Распакуйте архив полностью.
 3. Запустите `Gazyava-launcher.exe`.
 
